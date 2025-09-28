@@ -3,7 +3,6 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Spring_WithMaven.iml" filepath="$PROJECT_DIR$/Spring_WithMaven.iml" />
-      <module fileurl="file://$PROJECT_DIR$/demo_001/demo_001.iml" filepath="$PROJECT_DIR$/demo_001/demo_001.iml" />
     </modules>
   </component>
 </project>
